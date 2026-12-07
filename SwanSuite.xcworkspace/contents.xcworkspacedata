@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace version="1.0">
+   <FileRef location="group:SwanCore">
+   </FileRef>
+   <FileRef location="group:SwanList">
+   </FileRef>
+   <FileRef location="group:SwanDevice">
+   </FileRef>
+   <FileRef location="group:SwanKeychain">
+   </FileRef>
+   <FileRef location="group:SwanTree">
+   </FileRef>
+   <FileRef location="group:SwanListIndex">
+   </FileRef>
+</Workspace>

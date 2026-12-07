@@ -1,0 +1,25 @@
+{
+  "configurations": [
+    {
+      "id": "6F5C08A4-FE7B-48D4-B146-F57B0E03284C",
+      "name": "Configuration 1",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {},
+  "testTargets": [
+    {
+      "selectedTags": {
+        "tags": [
+          ".performance"
+        ]
+      },
+      "target": {
+        "containerPath": "container:SwanCore",
+        "identifier": "SwanCoreTests",
+        "name": "SwanCoreTests"
+      }
+    }
+  ],
+  "version": 1
+}

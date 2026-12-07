@@ -1,0 +1,9 @@
+/.codex/
+/.DS_Store
+/SwanCore/
+/SwanDevice/
+/SwanKeychain/
+/SwanList/
+/SwanListIndex/
+/SwanTree/
+**/xcuserdata/
