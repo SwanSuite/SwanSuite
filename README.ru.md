@@ -2,9 +2,14 @@
 
 ![Логотип SwanSuite](SwanSuite.png)
 
-[English](README.md)
-
 SwanSuite — набор библиотек Swift, в который входят SwanCore, SwanDevice, SwanGraph, SwanKeychain, SwanList, SwanListIndex, SwanTree и SwanUIKit. Подключите продукт `SwanSuite` к таргету и используйте `import SwanSuite`, чтобы получить доступ к библиотекам для вашей платформы.
+
+[![Swift 6](https://img.shields.io/badge/Swift-6-F49124.svg)](https://www.swift.org/)
+[![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-52B1F4.svg)](https://www.swift.org/documentation/package-manager/)
+[![Platforms](https://img.shields.io/badge/platforms-macOS_%7C_iOS_%7C_tvOS_%7C_watchOS-52B1F4.svg)](#требования)
+![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanSuite?color=lightgray)
+[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/SwanSuite?color=52B1F4)](https://github.com/SwanSuite/SwanSuite/releases)
+[![English](https://img.shields.io/badge/Language-English-EBAC73.svg)](README.md)
 
 ## Требования
 
