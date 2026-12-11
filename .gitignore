@@ -1,4 +1,7 @@
 /.codex/
+/.build/
+/.swiftpm/
+/Package.resolved
 /.DS_Store
 /Swan*/
 !/SwanSuite.xcworkspace/
