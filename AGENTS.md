@@ -25,6 +25,10 @@ Open `SwanSuite.xcworkspace` for workspace development and select the package sc
 
 Use four spaces, UpperCamelCase for types, and lowerCamelCase for methods and properties. Follow adjacent files for layout and use `///` comments to document public contracts, locking, and complexity. Use *element* for lists and *node* for trees.
 
+When a Swift file has a header comment, keep it at the very top of the file, before imports and conditional compilation directives.
+
+Within each type or extension, place public methods first, followed by internal methods, then private and fileprivate methods.
+
 Package tests use Swift Testing with `@Test`, `#expect`, and descriptive behavior names such as `releasingAnIndexLeavesTheOtherIndexesActive`. SwanDevice demo UI and integration tests use XCTest. Cover changed behavior and pertinent edge cases. Run the affected package’s tests and dependent suites when changing a shared API.
 
 ## Commits and Pull Requests
