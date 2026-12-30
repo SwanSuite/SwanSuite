@@ -6,7 +6,7 @@
    </FileRef>
    <FileRef location="group:SwanGraph">
    </FileRef>
-   <FileRef location="group:SwanKeychain">
+   <FileRef location="group:Sweecrets">
    </FileRef>
    <FileRef location="group:LinkedList">
    </FileRef>

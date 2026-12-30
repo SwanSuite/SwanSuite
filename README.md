@@ -31,11 +31,11 @@ The umbrella Swift package is discontinued. To migrate from version 1.0.0, repla
 
 - Directed and undirected graphs with or without edge weights. Manage nodes and edges, query neighbors, traverse breadth-first or depth-first, and find shortest paths by edge count or total weight. [Unweighted paths](https://github.com/SwanSuite/SwanGraph/blob/main/README.md#unweighted-route) · [Traversal](https://github.com/SwanSuite/SwanGraph/blob/main/README.md#traversal) · [Weighted paths](https://github.com/SwanSuite/SwanGraph/blob/main/README.md#shortest-weighted-route)
 
-### SwanKeychain
+### Sweecrets
 
-[README](https://github.com/SwanSuite/SwanKeychain/blob/main/README.md)
+[README](https://github.com/SwanSuite/Sweecrets/blob/main/README.md)
 
-- Asynchronous Keychain services for passwords, raw bytes, JSON values, and SwanCore `Storable` models. Configure item accessibility, Keychain Sharing access groups, and iCloud synchronization where supported. [Usage](https://github.com/SwanSuite/SwanKeychain/blob/main/README.md#usage) · [Access and synchronization](https://github.com/SwanSuite/SwanKeychain/blob/main/README.md#access-and-synchronization) · [iCloud demo](https://github.com/SwanSuite/SwanKeychain/blob/main/Demo/README.md)
+- Asynchronous Keychain services for passwords, raw bytes, JSON values, and SwanCore `Storable` models. Configure item accessibility, Keychain Sharing access groups, and iCloud synchronization where supported. [Usage](https://github.com/SwanSuite/Sweecrets/blob/main/README.md#usage) · [Access and synchronization](https://github.com/SwanSuite/Sweecrets/blob/main/README.md#access-and-synchronization) · [iCloud demo](https://github.com/SwanSuite/Sweecrets/blob/main/Demo/README.md)
 
 ### LinkedList
 
@@ -67,7 +67,7 @@ The umbrella Swift package is discontinued. To migrate from version 1.0.0, repla
 `SwanSuite.xcworkspace` opens local checkouts of the individual packages. To populate the workspace, run this from its root.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph SwanKeychain LinkedList LinkedListIndex Strees Swuite; do
+for package in SwanCore SwanDevice SwanGraph Sweecrets LinkedList LinkedListIndex Strees Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```

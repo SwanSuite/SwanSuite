@@ -31,11 +31,11 @@ SwanSuite — рабочая область Xcode для разработки б
 
 - Ориентированные и неориентированные графы с весами рёбер или без них. Добавление и удаление узлов и рёбер, поиск соседей, обход в ширину и глубину, кратчайшие пути по числу рёбер или сумме весов. [Путь без весов](https://github.com/SwanSuite/SwanGraph/blob/main/README.ru.md#путь-без-весов) · [Обход](https://github.com/SwanSuite/SwanGraph/blob/main/README.ru.md#обход-графа) · [Путь с весами](https://github.com/SwanSuite/SwanGraph/blob/main/README.ru.md#кратчайший-путь-с-весами)
 
-### SwanKeychain
+### Sweecrets
 
-[README](https://github.com/SwanSuite/SwanKeychain/blob/main/README.ru.md)
+[README](https://github.com/SwanSuite/Sweecrets/blob/main/README.ru.md)
 
-- Асинхронная работа с Keychain для паролей, байтов, JSON и моделей SwanCore `Storable`. Настройка доступности записей, групп Keychain Sharing и синхронизации через iCloud на поддерживаемых платформах. [Использование](https://github.com/SwanSuite/SwanKeychain/blob/main/README.ru.md#использование) · [Доступ и синхронизация](https://github.com/SwanSuite/SwanKeychain/blob/main/README.ru.md#доступ-и-синхронизация) · [Демо iCloud](https://github.com/SwanSuite/SwanKeychain/blob/main/Demo/README.ru.md)
+- Асинхронная работа с Keychain для паролей, байтов, JSON и моделей SwanCore `Storable`. Настройка доступности записей, групп Keychain Sharing и синхронизации через iCloud на поддерживаемых платформах. [Использование](https://github.com/SwanSuite/Sweecrets/blob/main/README.ru.md#использование) · [Доступ и синхронизация](https://github.com/SwanSuite/Sweecrets/blob/main/README.ru.md#доступ-и-синхронизация) · [Демо iCloud](https://github.com/SwanSuite/Sweecrets/blob/main/Demo/README.ru.md)
 
 ### LinkedList
 
@@ -67,7 +67,7 @@ SwanSuite — рабочая область Xcode для разработки б
 `SwanSuite.xcworkspace` открывает локальные копии отдельных пакетов. Выполните в корне workspace следующую команду.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph SwanKeychain LinkedList LinkedListIndex Strees Swuite; do
+for package in SwanCore SwanDevice SwanGraph Sweecrets LinkedList LinkedListIndex Strees Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```
