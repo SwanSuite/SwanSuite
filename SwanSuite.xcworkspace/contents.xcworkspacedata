@@ -2,7 +2,11 @@
 <Workspace version="1.0">
    <FileRef location="group:SwanCore">
    </FileRef>
-   <FileRef location="group:SwanDevice">
+   <FileRef location="group:Swaccess">
+   </FileRef>
+   <FileRef location="group:Swicture">
+   </FileRef>
+   <FileRef location="group:Sweech">
    </FileRef>
    <FileRef location="group:SwanGraph">
    </FileRef>

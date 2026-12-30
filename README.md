@@ -18,12 +18,17 @@ The umbrella Swift package is discontinued. To migrate from version 1.0.0, repla
 - File storage and `UserDefaults`, exclusive and read-write locks, `Cache` with eviction callbacks, and weak references and collections. [Storage](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/en/Storage.md) · [Locks](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/en/Locking.md) · [Cache](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/en/Cache.md) · [Weak collections](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/en/WeakCollections.md)
 - Validation of email addresses, phone numbers, and URLs. Localization, bundle metadata, and version comparison, formatting, and parsing. [Validation](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/en/DataValidation.md) · [Localization](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/en/Localization.md) · [Bundle metadata](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/en/BundleMetadata.md) · [Versions](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/en/Version.md)
 
-### SwanDevice
+### Swaccess
 
-[README](https://github.com/SwanSuite/SwanDevice/blob/main/README.md)
+Request media permissions and open system settings for the camera, microphone, photo library, and speech recognition. [README](https://github.com/SwanSuite/Swaccess/blob/main/README.md)
 
-- Photo library, camera, microphone, and speech recognition permissions. Access to privacy settings on macOS. [Permissions](https://github.com/SwanSuite/SwanDevice/blob/main/README.md#permissions)
-- Image picking from the library or camera on iOS, with single and multiple selection as supported by the selected source. Microphone recording and speech transcription on iOS and macOS. [Image picker](https://github.com/SwanSuite/SwanDevice/blob/main/README.md#image-selection-on-ios) · [Demo](https://github.com/SwanSuite/SwanDevice/blob/main/README.md#imagepicker-demo) · [Speech recognition](https://github.com/SwanSuite/SwanDevice/blob/main/README.md#speech-recognition-on-ios-and-macos)
+### Swicture
+
+Select photos or capture an image from the camera on iOS. [README](https://github.com/SwanSuite/Swicture/blob/main/README.md)
+
+### Sweech
+
+Record and transcribe microphone audio on iOS and macOS. [README](https://github.com/SwanSuite/Sweech/blob/main/README.md)
 
 ### SwanGraph
 
@@ -67,7 +72,7 @@ The umbrella Swift package is discontinued. To migrate from version 1.0.0, repla
 `SwanSuite.xcworkspace` opens local checkouts of the individual packages. To populate the workspace, run this from its root.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph Sweecrets LinkedList LinkedListIndex Strees Swuite; do
+for package in SwanCore Swaccess Swicture Sweech SwanGraph Sweecrets LinkedList LinkedListIndex Strees Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```

@@ -18,12 +18,17 @@ SwanSuite — рабочая область Xcode для разработки б
 - Файловое хранилище и `UserDefaults`, эксклюзивные блокировки и блокировки чтения и записи, `Cache` с обработчиком вытеснения, слабые ссылки и коллекции. [Хранилище](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/ru/Storage.md) · [Блокировки](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/ru/Locking.md) · [Кэш](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/ru/Cache.md) · [Слабые коллекции](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/ru/WeakCollections.md)
 - Проверка email, телефонов и ссылок. Локализация, метаданные бандла, сравнение, форматирование и разбор версий. [Валидация](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/ru/DataValidation.md) · [Локализация](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/ru/Localization.md) · [Метаданные бандла](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/ru/BundleMetadata.md) · [Версии](https://github.com/SwanSuite/SwanCore/blob/main/Documentation/ru/Version.md)
 
-### SwanDevice
+### Swaccess
 
-[README](https://github.com/SwanSuite/SwanDevice/blob/main/README.ru.md)
+Запрашивайте разрешения для камеры, микрофона, фототеки и распознавания речи и открывайте системные настройки. [README](https://github.com/SwanSuite/Swaccess/blob/main/README.ru.md)
 
-- Разрешения для медиатеки, камеры, микрофона и распознавания речи. Переход к настройкам конфиденциальности на macOS. [Разрешения](https://github.com/SwanSuite/SwanDevice/blob/main/README.ru.md#разрешения)
-- Выбор изображений из медиатеки или камеры на iOS. Одиночный и множественный выбор зависят от источника. Запись звука с микрофона и распознавание речи на iOS и macOS. [Выбор изображений](https://github.com/SwanSuite/SwanDevice/blob/main/README.ru.md#выбор-изображений-на-ios) · [Демо](https://github.com/SwanSuite/SwanDevice/blob/main/README.ru.md#демо-imagepicker) · [Распознавание речи](https://github.com/SwanSuite/SwanDevice/blob/main/README.ru.md#распознавание-речи-на-ios-и-macos)
+### Swicture
+
+Выбирайте фото из медиатеки и снимайте на камеру в iOS. [README](https://github.com/SwanSuite/Swicture/blob/main/README.ru.md)
+
+### Sweech
+
+Записывайте и транскрибируйте звук с микрофона в iOS и macOS. [README](https://github.com/SwanSuite/Sweech/blob/main/README.ru.md)
 
 ### SwanGraph
 
@@ -67,7 +72,7 @@ SwanSuite — рабочая область Xcode для разработки б
 `SwanSuite.xcworkspace` открывает локальные копии отдельных пакетов. Выполните в корне workspace следующую команду.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph Sweecrets LinkedList LinkedListIndex Strees Swuite; do
+for package in SwanCore Swaccess Swicture Sweech SwanGraph Sweecrets LinkedList LinkedListIndex Strees Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```
