@@ -4,9 +4,42 @@
 
 [![Русский](https://img.shields.io/badge/Language-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-52B1F4.svg)](README.ru.md)
 
-SwanSuite is an Xcode workspace for developing Swift libraries. Add the libraries you need directly from the repositories below. Each library’s README describes its installation and platform requirements.
+SwanSuite is an Xcode workspace and an optional Swift package that brings the libraries below into one import. You can also add any library directly from its own repository.
 
-The umbrella Swift package is discontinued. To migrate from version 1.0.0, replace the `SwanSuite` dependency with the packages your target uses, select their products, and replace `import SwanSuite` with imports of those modules.
+## Installation
+
+In Xcode, add `https://github.com/SwanSuite/SwanSuite` as a package dependency and select the `SwanSuite` product. In SwiftPM, add the dependency below and link `.product(name: "SwanSuite", package: "SwanSuite")` to your target.
+
+```swift
+.package(url: "https://github.com/SwanSuite/SwanSuite", from: "2.0.0")
+```
+
+Use `import SwanSuite` in your source files.
+
+## Platform support
+
+SwanSuite requires Swift 6. The shared modules are SwanCore, Sgraphs, LinkedList, LinkedListIndex, Strees, and Sweecrets.
+
+| Platform | Minimum version | Additional modules |
+| --- | ---: | --- |
+| macOS | 14 | Swaccess, Sweech |
+| iOS | 17 | Swaccess, Swicture, Sweech, Swuite |
+| tvOS | 17 | Swaccess, Swuite |
+| watchOS | 9 | — |
+
+## Upgrading from 1.0.0
+
+Update the package requirement to 2.0.0 and keep `import SwanSuite`. If you also use direct imports or qualify types with module names, update them to the new names.
+
+| Previous module | Current module |
+| --- | --- |
+| SwanGraph | Sgraphs |
+| SwanList | LinkedList |
+| SwanListIndex | LinkedListIndex |
+| SwanTree | Strees |
+| SwanKeychain | Sweecrets |
+| SwanUIKit | Swuite |
+| SwanDevice | Swaccess, Swicture, Sweech |
 
 ## Packages and documentation
 

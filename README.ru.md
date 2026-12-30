@@ -4,9 +4,42 @@
 
 [![English](https://img.shields.io/badge/Language-English-EBAC73.svg)](README.md)
 
-SwanSuite — рабочая область Xcode для разработки библиотек Swift. Подключайте нужные библиотеки напрямую из репозиториев ниже. Инструкции по установке и требования к платформам есть в README каждой библиотеки.
+SwanSuite — рабочая область Xcode и опциональный Swift-пакет, который подключает перечисленные ниже библиотеки одним импортом. Любую библиотеку можно также подключить напрямую из её репозитория.
 
-Выпуск объединяющего Swift-пакета прекращён. Для перехода с версии 1.0.0 замените зависимость от `SwanSuite` на нужные вашему таргету пакеты, выберите их продукты и замените `import SwanSuite` на импорты этих модулей.
+## Подключение
+
+В Xcode добавьте зависимость по адресу `https://github.com/SwanSuite/SwanSuite` и выберите продукт `SwanSuite`. В SwiftPM добавьте зависимость ниже и подключите `.product(name: "SwanSuite", package: "SwanSuite")` к таргету.
+
+```swift
+.package(url: "https://github.com/SwanSuite/SwanSuite", from: "2.0.0")
+```
+
+В исходном коде используйте `import SwanSuite`.
+
+## Поддержка платформ
+
+Требуется Swift 6. На всех платформах доступны SwanCore, Sgraphs, LinkedList, LinkedListIndex, Strees и Sweecrets.
+
+| Платформа | Минимальная версия | Дополнительные модули |
+| --- | ---: | --- |
+| macOS | 14 | Swaccess, Sweech |
+| iOS | 17 | Swaccess, Swicture, Sweech, Swuite |
+| tvOS | 17 | Swaccess, Swuite |
+| watchOS | 9 | — |
+
+## Переход с 1.0.0
+
+Обновите требование к версии пакета до 2.0.0 и сохраните `import SwanSuite`. Если вы также импортируете отдельные модули или указываете имена модулей перед типами, обновите эти имена.
+
+| Прежний модуль | Текущий модуль |
+| --- | --- |
+| SwanGraph | Sgraphs |
+| SwanList | LinkedList |
+| SwanListIndex | LinkedListIndex |
+| SwanTree | Strees |
+| SwanKeychain | Sweecrets |
+| SwanUIKit | Swuite |
+| SwanDevice | Swaccess, Swicture, Sweech |
 
 ## Пакеты и документация
 
