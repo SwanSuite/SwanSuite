@@ -49,11 +49,11 @@ The umbrella Swift package is discontinued. To migrate from version 1.0.0, repla
 
 - Add multiple indexes to an existing SwanList. Look up exact keys, including duplicates, or search string prefixes. Normalize keys for prefix lookup, and keep indexes up to date as elements are inserted, removed, or edited through the list API. [Exact keys](https://github.com/SwanSuite/SwanListIndex/blob/main/README.md#index-an-existing-list) · [Prefix keys](https://github.com/SwanSuite/SwanListIndex/blob/main/README.md#search-by-prefix)
 
-### SwanTree
+### Strees
 
-[README](https://github.com/SwanSuite/SwanTree/blob/main/README.md)
+[README](https://github.com/SwanSuite/Strees/blob/main/README.md)
 
-- Ordered key-value storage in a binary search tree with synchronized updates and in-order traversal. Supports AVL, red-black, and scapegoat balancing, unbalanced trees, and custom strategies. A generic trie supports prefix lookup. [Overview](https://github.com/SwanSuite/SwanTree/blob/main/README.md#overview) · [Trie](https://github.com/SwanSuite/SwanTree/blob/main/README.md#prefix-search-with-trie) · [Balancing](https://github.com/SwanSuite/SwanTree/blob/main/README.md#balancing-strategies) · [Custom strategies](https://github.com/SwanSuite/SwanTree/blob/main/README.md#custom-strategies)
+- Ordered key-value storage in a binary search tree with synchronized updates and in-order traversal. Supports AVL, red-black, and scapegoat balancing, unbalanced trees, and custom strategies. A generic trie supports prefix lookup. [Overview](https://github.com/SwanSuite/Strees/blob/main/README.md#overview) · [Trie](https://github.com/SwanSuite/Strees/blob/main/README.md#prefix-search-with-trie) · [Balancing](https://github.com/SwanSuite/Strees/blob/main/README.md#balancing-strategies) · [Custom strategies](https://github.com/SwanSuite/Strees/blob/main/README.md#custom-strategies)
 
 ### Swuite
 
@@ -67,7 +67,7 @@ The umbrella Swift package is discontinued. To migrate from version 1.0.0, repla
 `SwanSuite.xcworkspace` opens local checkouts of the individual packages. To populate the workspace, run this from its root.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree Swuite; do
+for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree Strees Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```

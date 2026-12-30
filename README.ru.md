@@ -49,11 +49,11 @@ SwanSuite — рабочая область Xcode для разработки б
 
 - Несколько индексов для существующего SwanList. Поиск по точному ключу с поддержкой дубликатов, поиск по префиксу строки и нормализация ключей. Индексы обновляются при добавлении, удалении и редактировании элементов через API списка. [Точные ключи](https://github.com/SwanSuite/SwanListIndex/blob/main/README.ru.md#индекс-для-существующего-списка) · [Префиксы](https://github.com/SwanSuite/SwanListIndex/blob/main/README.ru.md#поиск-по-префиксу)
 
-### SwanTree
+### Strees
 
-[README](https://github.com/SwanSuite/SwanTree/blob/main/README.ru.md)
+[README](https://github.com/SwanSuite/Strees/blob/main/README.ru.md)
 
-- Упорядоченное хранилище ключей и значений в дереве двоичного поиска с синхронизированными обновлениями и обходом по порядку. Поддерживаются AVL-деревья, красно-чёрные деревья, scapegoat-балансировка, деревья без балансировки и пользовательские стратегии. Обобщённое префиксное дерево поддерживает поиск по префиксу. [Обзор](https://github.com/SwanSuite/SwanTree/blob/main/README.ru.md#обзор) · [Префиксное дерево](https://github.com/SwanSuite/SwanTree/blob/main/README.ru.md#префиксный-поиск-через-trie) · [Балансировка](https://github.com/SwanSuite/SwanTree/blob/main/README.ru.md#стратегии-балансировки) · [Своя стратегия](https://github.com/SwanSuite/SwanTree/blob/main/README.ru.md#своя-стратегия)
+- Упорядоченное хранилище ключей и значений в дереве двоичного поиска с синхронизированными обновлениями и обходом по порядку. Поддерживаются AVL-деревья, красно-чёрные деревья, scapegoat-балансировка, деревья без балансировки и пользовательские стратегии. Обобщённое префиксное дерево поддерживает поиск по префиксу. [Обзор](https://github.com/SwanSuite/Strees/blob/main/README.ru.md#обзор) · [Префиксное дерево](https://github.com/SwanSuite/Strees/blob/main/README.ru.md#префиксный-поиск-через-trie) · [Балансировка](https://github.com/SwanSuite/Strees/blob/main/README.ru.md#стратегии-балансировки) · [Своя стратегия](https://github.com/SwanSuite/Strees/blob/main/README.ru.md#своя-стратегия)
 
 ### Swuite
 
@@ -67,7 +67,7 @@ SwanSuite — рабочая область Xcode для разработки б
 `SwanSuite.xcworkspace` открывает локальные копии отдельных пакетов. Выполните в корне workspace следующую команду.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree Swuite; do
+for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree Strees Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```
