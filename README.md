@@ -30,11 +30,11 @@ Select photos or capture an image from the camera on iOS. [README](https://githu
 
 Record and transcribe microphone audio on iOS and macOS. [README](https://github.com/SwanSuite/Sweech/blob/main/README.md)
 
-### SwanGraph
+### Sgraphs
 
-[README](https://github.com/SwanSuite/SwanGraph/blob/main/README.md)
+[README](https://github.com/SwanSuite/Sgraphs/blob/main/README.md)
 
-- Directed and undirected graphs with or without edge weights. Manage nodes and edges, query neighbors, traverse breadth-first or depth-first, and find shortest paths by edge count or total weight. [Unweighted paths](https://github.com/SwanSuite/SwanGraph/blob/main/README.md#unweighted-route) · [Traversal](https://github.com/SwanSuite/SwanGraph/blob/main/README.md#traversal) · [Weighted paths](https://github.com/SwanSuite/SwanGraph/blob/main/README.md#shortest-weighted-route)
+- Directed and undirected graphs with or without edge weights. Manage nodes and edges, query neighbors, traverse breadth-first or depth-first, and find shortest paths by edge count or total weight. [Unweighted paths](https://github.com/SwanSuite/Sgraphs/blob/main/README.md#unweighted-route) · [Traversal](https://github.com/SwanSuite/Sgraphs/blob/main/README.md#traversal) · [Weighted paths](https://github.com/SwanSuite/Sgraphs/blob/main/README.md#shortest-weighted-route)
 
 ### Sweecrets
 
@@ -72,7 +72,7 @@ Record and transcribe microphone audio on iOS and macOS. [README](https://github
 `SwanSuite.xcworkspace` opens local checkouts of the individual packages. To populate the workspace, run this from its root.
 
 ```sh
-for package in SwanCore Swaccess Swicture Sweech SwanGraph Sweecrets LinkedList LinkedListIndex Strees Swuite; do
+for package in SwanCore Swaccess Swicture Sweech Sgraphs Sweecrets LinkedList LinkedListIndex Strees Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```
