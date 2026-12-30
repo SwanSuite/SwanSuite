@@ -55,19 +55,19 @@ The umbrella Swift package is discontinued. To migrate from version 1.0.0, repla
 
 - Ordered key-value storage in a binary search tree with synchronized updates and in-order traversal. Supports AVL, red-black, and scapegoat balancing, unbalanced trees, and custom strategies. A generic trie supports prefix lookup. [Overview](https://github.com/SwanSuite/SwanTree/blob/main/README.md#overview) · [Trie](https://github.com/SwanSuite/SwanTree/blob/main/README.md#prefix-search-with-trie) · [Balancing](https://github.com/SwanSuite/SwanTree/blob/main/README.md#balancing-strategies) · [Custom strategies](https://github.com/SwanSuite/SwanTree/blob/main/README.md#custom-strategies)
 
-### SwanUIKit
+### Swuite
 
-[README](https://github.com/SwanSuite/SwanUIKit/blob/main/README.md)
+[README](https://github.com/SwanSuite/Swuite/blob/main/README.md)
 
 - Chained view configuration and Auto Layout, UIAppearance, padding, clipping and selective corner rounding, color helpers, and adaptive shadows with spread.
-- Resize images, add backgrounds, cache solid color images, present localized alerts, replace the root view controller, and customize tab transitions. iOS also supports edge swipes between tabs. [Feature guide](https://github.com/SwanSuite/SwanUIKit/blob/main/Documentation/en/Guide.md) · [Demo](https://github.com/SwanSuite/SwanUIKit/blob/main/README.md#demo)
+- Resize images, add backgrounds, cache solid color images, present localized alerts, replace the root view controller, and customize tab transitions. iOS also supports edge swipes between tabs. [Feature guide](https://github.com/SwanSuite/Swuite/blob/main/Documentation/en/Guide.md) · [Demo](https://github.com/SwanSuite/Swuite/blob/main/README.md#demo)
 
 ## Workspace development
 
 `SwanSuite.xcworkspace` opens local checkouts of the individual packages. To populate the workspace, run this from its root.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree SwanUIKit; do
+for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```

@@ -55,19 +55,19 @@ SwanSuite — рабочая область Xcode для разработки б
 
 - Упорядоченное хранилище ключей и значений в дереве двоичного поиска с синхронизированными обновлениями и обходом по порядку. Поддерживаются AVL-деревья, красно-чёрные деревья, scapegoat-балансировка, деревья без балансировки и пользовательские стратегии. Обобщённое префиксное дерево поддерживает поиск по префиксу. [Обзор](https://github.com/SwanSuite/SwanTree/blob/main/README.ru.md#обзор) · [Префиксное дерево](https://github.com/SwanSuite/SwanTree/blob/main/README.ru.md#префиксный-поиск-через-trie) · [Балансировка](https://github.com/SwanSuite/SwanTree/blob/main/README.ru.md#стратегии-балансировки) · [Своя стратегия](https://github.com/SwanSuite/SwanTree/blob/main/README.ru.md#своя-стратегия)
 
-### SwanUIKit
+### Swuite
 
-[README](https://github.com/SwanSuite/SwanUIKit/blob/main/README.ru.md)
+[README](https://github.com/SwanSuite/Swuite/blob/main/README.ru.md)
 
 - Цепочки настройки UIKit и Auto Layout, UIAppearance, отступы, обрезка и выборочное скругление углов, работа с цветами и адаптивные тени с расширением контура.
-- Масштабирование изображений, заливка фона, кэш одноцветных образцов, локализованные алерты, замена корневого контроллера и настройка переходов между вкладками. На iOS доступны свайпы от края экрана. [Руководство](https://github.com/SwanSuite/SwanUIKit/blob/main/Documentation/ru/Guide.md) · [Демо](https://github.com/SwanSuite/SwanUIKit/blob/main/README.ru.md#демо)
+- Масштабирование изображений, заливка фона, кэш одноцветных образцов, локализованные алерты, замена корневого контроллера и настройка переходов между вкладками. На iOS доступны свайпы от края экрана. [Руководство](https://github.com/SwanSuite/Swuite/blob/main/Documentation/ru/Guide.md) · [Демо](https://github.com/SwanSuite/Swuite/blob/main/README.ru.md#демо)
 
 ## Работа с workspace
 
 `SwanSuite.xcworkspace` открывает локальные копии отдельных пакетов. Выполните в корне workspace следующую команду.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree SwanUIKit; do
+for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```
