@@ -37,17 +37,17 @@ The umbrella Swift package is discontinued. To migrate from version 1.0.0, repla
 
 - Asynchronous Keychain services for passwords, raw bytes, JSON values, and SwanCore `Storable` models. Configure item accessibility, Keychain Sharing access groups, and iCloud synchronization where supported. [Usage](https://github.com/SwanSuite/SwanKeychain/blob/main/README.md#usage) · [Access and synchronization](https://github.com/SwanSuite/SwanKeychain/blob/main/README.md#access-and-synchronization) · [iCloud demo](https://github.com/SwanSuite/SwanKeychain/blob/main/Demo/README.md)
 
-### SwanList
+### LinkedList
 
-[README](https://github.com/SwanSuite/SwanList/blob/main/README.md)
+[README](https://github.com/SwanSuite/LinkedList/blob/main/README.md)
 
-- Singly and doubly linked lists, including weakly held elements, for queues, stacks, and deques. Insert and remove at either end or around a known element, use a cursor, traverse under a read lock or with unlocked callbacks, observe mutations, and sort or filter elements. [Overview](https://github.com/SwanSuite/SwanList/blob/main/README.md#overview) · [Traversal](https://github.com/SwanSuite/SwanList/blob/main/README.md#traversal-under-a-read-lock) · [Observation](https://github.com/SwanSuite/SwanList/blob/main/README.md#observing-changes) · [Benchmarks](https://github.com/SwanSuite/SwanList/blob/main/README.md#benchmarks)
+- Singly and doubly linked lists, including weakly held elements, for queues, stacks, and deques. Insert and remove at either end or around a known element, use a cursor, traverse under a read lock or with unlocked callbacks, observe mutations, and sort or filter elements. [Overview](https://github.com/SwanSuite/LinkedList/blob/main/README.md#overview) · [Traversal](https://github.com/SwanSuite/LinkedList/blob/main/README.md#traversal-under-a-read-lock) · [Observation](https://github.com/SwanSuite/LinkedList/blob/main/README.md#observing-changes) · [Benchmarks](https://github.com/SwanSuite/LinkedList/blob/main/README.md#benchmarks)
 
-### SwanListIndex
+### LinkedListIndex
 
-[README](https://github.com/SwanSuite/SwanListIndex/blob/main/README.md)
+[README](https://github.com/SwanSuite/LinkedListIndex/blob/main/README.md)
 
-- Add multiple indexes to an existing SwanList. Look up exact keys, including duplicates, or search string prefixes. Normalize keys for prefix lookup, and keep indexes up to date as elements are inserted, removed, or edited through the list API. [Exact keys](https://github.com/SwanSuite/SwanListIndex/blob/main/README.md#index-an-existing-list) · [Prefix keys](https://github.com/SwanSuite/SwanListIndex/blob/main/README.md#search-by-prefix)
+- Add multiple indexes to an existing LinkedList. Look up exact keys, including duplicates, or search string prefixes. Normalize keys for prefix lookup, and keep indexes up to date as elements are inserted, removed, or edited through the list API. [Exact keys](https://github.com/SwanSuite/LinkedListIndex/blob/main/README.md#index-an-existing-list) · [Prefix keys](https://github.com/SwanSuite/LinkedListIndex/blob/main/README.md#search-by-prefix)
 
 ### Strees
 
@@ -67,7 +67,7 @@ The umbrella Swift package is discontinued. To migrate from version 1.0.0, repla
 `SwanSuite.xcworkspace` opens local checkouts of the individual packages. To populate the workspace, run this from its root.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree Strees Swuite; do
+for package in SwanCore SwanDevice SwanGraph SwanKeychain LinkedList LinkedListIndex Strees Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```

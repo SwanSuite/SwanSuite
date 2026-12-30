@@ -8,11 +8,9 @@
    </FileRef>
    <FileRef location="group:SwanKeychain">
    </FileRef>
-   <FileRef location="group:SwanList">
+   <FileRef location="group:LinkedList">
    </FileRef>
-   <FileRef location="group:SwanListIndex">
-   </FileRef>
-   <FileRef location="group:SwanTree">
+   <FileRef location="group:LinkedListIndex">
    </FileRef>
    <FileRef location="group:Strees">
    </FileRef>

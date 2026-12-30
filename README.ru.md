@@ -37,17 +37,17 @@ SwanSuite — рабочая область Xcode для разработки б
 
 - Асинхронная работа с Keychain для паролей, байтов, JSON и моделей SwanCore `Storable`. Настройка доступности записей, групп Keychain Sharing и синхронизации через iCloud на поддерживаемых платформах. [Использование](https://github.com/SwanSuite/SwanKeychain/blob/main/README.ru.md#использование) · [Доступ и синхронизация](https://github.com/SwanSuite/SwanKeychain/blob/main/README.ru.md#доступ-и-синхронизация) · [Демо iCloud](https://github.com/SwanSuite/SwanKeychain/blob/main/Demo/README.ru.md)
 
-### SwanList
+### LinkedList
 
-[README](https://github.com/SwanSuite/SwanList/blob/main/README.ru.md)
+[README](https://github.com/SwanSuite/LinkedList/blob/main/README.ru.md)
 
-- Односвязные и двусвязные списки для очередей, стеков и деков, включая списки со слабыми ссылками на элементы. Вставка и удаление с обоих концов или рядом с известным элементом, курсор, обход под блокировкой чтения или с вызовами вне блокировки, наблюдение за изменениями, сортировка и фильтрация. [Операции со списком](https://github.com/SwanSuite/SwanList/blob/main/README.ru.md#операции-со-списком) · [Обход](https://github.com/SwanSuite/SwanList/blob/main/README.ru.md#обход) · [Наблюдение](https://github.com/SwanSuite/SwanList/blob/main/README.ru.md#наблюдение-за-изменениями) · [Производительность](https://github.com/SwanSuite/SwanList/blob/main/README.ru.md#производительность)
+- Односвязные и двусвязные списки для очередей, стеков и деков, включая списки со слабыми ссылками на элементы. Вставка и удаление с обоих концов или рядом с известным элементом, курсор, обход под блокировкой чтения или с вызовами вне блокировки, наблюдение за изменениями, сортировка и фильтрация. [Операции со списком](https://github.com/SwanSuite/LinkedList/blob/main/README.ru.md#операции-со-списком) · [Обход](https://github.com/SwanSuite/LinkedList/blob/main/README.ru.md#обход) · [Наблюдение](https://github.com/SwanSuite/LinkedList/blob/main/README.ru.md#наблюдение-за-изменениями) · [Производительность](https://github.com/SwanSuite/LinkedList/blob/main/README.ru.md#производительность)
 
-### SwanListIndex
+### LinkedListIndex
 
-[README](https://github.com/SwanSuite/SwanListIndex/blob/main/README.ru.md)
+[README](https://github.com/SwanSuite/LinkedListIndex/blob/main/README.ru.md)
 
-- Несколько индексов для существующего SwanList. Поиск по точному ключу с поддержкой дубликатов, поиск по префиксу строки и нормализация ключей. Индексы обновляются при добавлении, удалении и редактировании элементов через API списка. [Точные ключи](https://github.com/SwanSuite/SwanListIndex/blob/main/README.ru.md#индекс-для-существующего-списка) · [Префиксы](https://github.com/SwanSuite/SwanListIndex/blob/main/README.ru.md#поиск-по-префиксу)
+- Несколько индексов для существующего LinkedList. Поиск по точному ключу с поддержкой дубликатов, поиск по префиксу строки и нормализация ключей. Индексы обновляются при добавлении, удалении и редактировании элементов через API списка. [Точные ключи](https://github.com/SwanSuite/LinkedListIndex/blob/main/README.ru.md#индекс-для-существующего-списка) · [Префиксы](https://github.com/SwanSuite/LinkedListIndex/blob/main/README.ru.md#поиск-по-префиксу)
 
 ### Strees
 
@@ -67,7 +67,7 @@ SwanSuite — рабочая область Xcode для разработки б
 `SwanSuite.xcworkspace` открывает локальные копии отдельных пакетов. Выполните в корне workspace следующую команду.
 
 ```sh
-for package in SwanCore SwanDevice SwanGraph SwanKeychain SwanList SwanListIndex SwanTree Strees Swuite; do
+for package in SwanCore SwanDevice SwanGraph SwanKeychain LinkedList LinkedListIndex Strees Swuite; do
     git clone "https://github.com/SwanSuite/${package}.git"
 done
 ```
