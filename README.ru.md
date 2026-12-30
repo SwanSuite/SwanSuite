@@ -2,55 +2,11 @@
 
 ![Логотип SwanSuite](SwanSuite.png)
 
-SwanSuite — набор библиотек Swift, в который входят SwanCore, SwanDevice, SwanGraph, SwanKeychain, SwanList, SwanListIndex, SwanTree и SwanUIKit. Подключите продукт `SwanSuite` к таргету и используйте `import SwanSuite`, чтобы получить доступ к библиотекам для вашей платформы.
-
-[![Swift 6](https://img.shields.io/badge/Swift-6-F49124.svg)](https://www.swift.org/)
-[![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-52B1F4.svg)](https://www.swift.org/documentation/package-manager/)
-[![Platforms](https://img.shields.io/badge/platforms-macOS_%7C_iOS_%7C_tvOS_%7C_watchOS-52B1F4.svg)](#требования)
-![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanSuite?color=lightgray)
-[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/SwanSuite?color=52B1F4)](https://github.com/SwanSuite/SwanSuite/releases)
 [![English](https://img.shields.io/badge/Language-English-EBAC73.svg)](README.md)
 
-## Требования
+SwanSuite — рабочая область Xcode для разработки библиотек Swift. Подключайте нужные библиотеки напрямую из репозиториев ниже. Инструкции по установке и требования к платформам есть в README каждой библиотеки.
 
-Swift 6.0 или новее.
-
-| Платформа | Минимальная версия | Модули в дополнение к общему набору |
-| --- | ---: | --- |
-| iOS | 17 | SwanDevice, SwanUIKit |
-| macOS | 14 | SwanDevice |
-| tvOS | 17 | SwanDevice, SwanUIKit |
-| watchOS | 9 | — |
-
-В общий набор входят SwanCore, SwanGraph, SwanKeychain, SwanList, SwanListIndex и SwanTree. Для API каждого модуля действуют его собственные требования. Подключайте библиотеку напрямую, если вам нужен только этот модуль или его более низкие минимальные версии ОС.
-
-## Подключение
-
-Добавьте зависимость от пакета и подключите библиотечный продукт к таргету.
-
-```swift
-dependencies: [
-    .package(url: "https://github.com/SwanSuite/SwanSuite", from: "1.0.0")
-],
-targets: [
-    .target(
-        name: "MyApp",
-        dependencies: [.product(name: "SwanSuite", package: "SwanSuite")]
-    )
-]
-```
-
-В Xcode добавьте зависимость по адресу `https://github.com/SwanSuite/SwanSuite` и выберите продукт `SwanSuite`. Для локальной копии используйте `.package(path: "../SwanSuite")`.
-
-## Использование
-
-```swift
-import SwanSuite
-
-var routes = Graph<String>(direction: .undirected)
-routes.addEdge(from: "Oslo", to: "Stockholm")
-let version = CanonicalVersion(major: 1, minor: 2, patch: 0)
-```
+Выпуск объединяющего Swift-пакета прекращён. Для перехода с версии 1.0.0 замените зависимость от `SwanSuite` на нужные вашему таргету пакеты, выберите их продукты и замените `import SwanSuite` на импорты этих модулей.
 
 ## Пакеты и документация
 

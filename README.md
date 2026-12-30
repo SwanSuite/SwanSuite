@@ -2,55 +2,11 @@
 
 ![SwanSuite logo](SwanSuite.png)
 
-SwanSuite is a set of Swift libraries that includes SwanCore, SwanDevice, SwanGraph, SwanKeychain, SwanList, SwanListIndex, SwanTree, and SwanUIKit. Add the `SwanSuite` product to a target and use `import SwanSuite` to access the libraries available on your platform.
-
-[![Swift 6](https://img.shields.io/badge/Swift-6-F49124.svg)](https://www.swift.org/)
-[![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-52B1F4.svg)](https://www.swift.org/documentation/package-manager/)
-[![Platforms](https://img.shields.io/badge/platforms-macOS_%7C_iOS_%7C_tvOS_%7C_watchOS-52B1F4.svg)](#requirements)
-![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanSuite?color=lightgray)
-[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/SwanSuite?color=52B1F4)](https://github.com/SwanSuite/SwanSuite/releases)
 [![Русский](https://img.shields.io/badge/Language-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-52B1F4.svg)](README.ru.md)
 
-## Requirements
+SwanSuite is an Xcode workspace for developing Swift libraries. Add the libraries you need directly from the repositories below. Each library’s README describes its installation and platform requirements.
 
-Swift 6.0 or later.
-
-| Platform | Minimum version | Modules in addition to the shared set |
-| --- | ---: | --- |
-| iOS | 17 | SwanDevice, SwanUIKit |
-| macOS | 14 | SwanDevice |
-| tvOS | 17 | SwanDevice, SwanUIKit |
-| watchOS | 9 | — |
-
-The shared set includes SwanCore, SwanGraph, SwanKeychain, SwanList, SwanListIndex, and SwanTree. Each module’s own availability rules still apply. Add a library directly when you only need that module or its lower deployment targets.
-
-## Installation
-
-Add the package dependency and select the library product in your target.
-
-```swift
-dependencies: [
-    .package(url: "https://github.com/SwanSuite/SwanSuite", from: "1.0.0")
-],
-targets: [
-    .target(
-        name: "MyApp",
-        dependencies: [.product(name: "SwanSuite", package: "SwanSuite")]
-    )
-]
-```
-
-In Xcode, add `https://github.com/SwanSuite/SwanSuite` as a package dependency and select the `SwanSuite` product. For a local checkout, use `.package(path: "../SwanSuite")` instead.
-
-## Usage
-
-```swift
-import SwanSuite
-
-var routes = Graph<String>(direction: .undirected)
-routes.addEdge(from: "Oslo", to: "Stockholm")
-let version = CanonicalVersion(major: 1, minor: 2, patch: 0)
-```
+The umbrella Swift package is discontinued. To migrate from version 1.0.0, replace the `SwanSuite` dependency with the packages your target uses, select their products, and replace `import SwanSuite` with imports of those modules.
 
 ## Packages and documentation
 
